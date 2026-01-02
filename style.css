@@ -1,0 +1,146 @@
+:root {
+  --primary: #0a3d62;
+  --accent: #feca57;
+  --light: #f5f6fa;
+  --dark: #1e272e;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: var(--light);
+  color: var(--dark);
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 60px;
+  background: var(--primary);
+  color: #fff;
+}
+
+.navbar a {
+  margin-left: 25px;
+  color: #fff;
+  text-decoration: none;
+}
+
+/* HERO */
+.hero {
+  height: 90vh;
+  background: linear-gradient(rgba(0,0,0,.5), rgba(0,0,0,.5)),
+              url('mainBG.jpg ') center/cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-content {
+  text-align: center;
+  color: #fff;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 30px;
+  background: var(--accent);
+  color: #000;
+  text-decoration: none;
+  border-radius: 25px;
+}
+
+/* SECTIONS */
+section {
+  padding: 80px 60px;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+/* DESTINATIONS */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.card {
+  height: 280px;
+  border-radius: 15px;
+  display: flex;
+  align-items: flex-end;
+  padding: 20px;
+  color: #fff;
+  font-size: 24px;
+  transition: transform .3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.paris { background: url('HERO_UltimateParis_Heroshutterstock_112137761.jpg') center/cover; }
+.maldives { background: url('maldives\ img.webp') center/cover; }
+.dubai { background: url('dubai\ img.webp') center/cover; }
+
+/* PACKAGES */
+.package-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.package-card {
+  background: rgba(255,255,255,0.8);
+  backdrop-filter: blur(10px);
+  padding: 30px;
+  border-radius: 20px;
+  text-align: center;
+}
+
+.featured {
+  border: 2px solid var(--accent);
+}
+
+/* TESTIMONIALS */
+.testimonial-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.testimonial {
+  background: #fff;
+  padding: 25px;
+  border-radius: 15px;
+}
+
+/* FOOTER */
+footer {
+  background: var(--primary);
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .grid, .package-grid, .testimonial-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .navbar {
+    flex-direction: column;
+    align-items: center;
+  }
+}
